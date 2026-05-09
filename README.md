@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Luxi. Real Name: VU DINH TUAN ANH ( 2001 ). Vietnamese
 
-<!--
-**luxielx/luxielx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student in Singapore building AI-powered software and backend systems.
 
-Here are some ideas to get you started:
+## Current Focus
+- Applied AI / LLM applications
+- Backend engineering
+- RAG systems
+- Python, TypeScript, Java
+- Docker, PostgreSQL, FastAPI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+Coming soon:
+- AI Document Assistant
+- AI Shorts Studio
+- Career OS
+
+## Background
+I started programming through Minecraft/Spigot plugin development at the age of 15, which taught me Java, event-driven systems, and building tools for real users.
